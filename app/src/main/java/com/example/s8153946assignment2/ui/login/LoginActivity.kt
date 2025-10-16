@@ -10,6 +10,7 @@ import com.example.s8153946assignment2.databinding.ActivityLoginBinding
 import com.example.s8153946assignment2.ui.dashboard.DashboardActivity
 import com.example.s8153946assignment2.util.Resource
 import dagger.hilt.android.AndroidEntryPoint
+// chore: add header comment for git demo (no functional change)
 
 @AndroidEntryPoint
 class LoginActivity : AppCompatActivity() {
@@ -25,7 +26,7 @@ class LoginActivity : AppCompatActivity() {
         binding.btnLogin.setOnClickListener {
             val username = binding.etName.text.toString().trim()
             val password = binding.etId.text.toString().trim()
-            // ✅ 把真正输入的用户名和密码传给 ViewModel
+
             viewModel.login(username = username, password = password)
         }
 
