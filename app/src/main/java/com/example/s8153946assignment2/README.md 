@@ -1,3 +1,7 @@
+# 🎬 NIT3213 Android Assignment 2
+
+This project is a simple movie dashboard app built using **MVVM architecture**, **Hilt dependency injection**, and **Retrofit** for networking.
+
 # 🎬 Movie App – Assignment 2
 **Unit:** NIT3213 Mobile Application Development
 **Student Name:** rocky Yu
