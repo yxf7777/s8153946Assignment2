@@ -1,13 +1,16 @@
+// 🧠 Resource.kt
+// Generic sealed class for representing data loading states in UI.
+// Used to wrap data responses with Loading, Success, or Error states.
 package com.example.s8153946assignment2.util
 
-// 用来统一表示数据加载状态的封装类
+// An encapsulation class used to uniformly represent data loading status
 sealed class Resource<out T> {
-    // 加载状态
+    // Loading status
     class Loading<out T> : Resource<T>()
 
-    // 成功状态（包含返回数据）
+    // Successful status (including returned data)
     data class Success<out T>(val data: T) : Resource<T>()
 
-    // 错误状态（包含错误信息）
+    // Error status (including error message)
     data class Error(val message: String) : Resource<Nothing>()
 }
