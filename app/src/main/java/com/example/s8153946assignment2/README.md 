@@ -3,6 +3,7 @@
 This project is a simple movie dashboard app built using **MVVM architecture**, **Hilt dependency injection**, and **Retrofit** for networking.
 
 # 🎬 Movie App – Assignment 2
+
 **Unit:** NIT3213 Mobile Application Development
 **Student Name:** rocky Yu
 **Student ID:** s8153946
@@ -81,4 +82,16 @@ kapt "com.google.dagger:hilt-compiler:2.48"
 ## Version Control
 This project uses Git for version control.
 The GitHub repository includes detailed commit history that tracks the development process step-by-step.
+
+---
+
+### 👩‍🎓 Student Info
+- **Name:** Rocky (S8153946)
+- **Unit:** NIT3213 Android Development
+- **Assignment:** Final Project
+- **Notes:**
+  - Unit tests created for `LoginValidator`
+  - Implemented Git version control with multiple clear commits
+  - Followed MVVM and Hilt architecture
+
 
