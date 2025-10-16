@@ -11,7 +11,7 @@
         android:layout_height="wrap_content"
         android:orientation="vertical">
 
-        <!-- 返回按钮 -->
+        <!-- Back button -->
         <ImageButton
             android:id="@+id/btnBack"
             android:layout_width="36dp"
@@ -24,7 +24,7 @@
             android:contentDescription="Back"
             android:layout_marginBottom="16dp" />
 
-        <!-- 卡片容器 -->
+        <!-- Card container -->
         <androidx.cardview.widget.CardView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -39,7 +39,7 @@
                 android:orientation="vertical"
                 android:padding="20dp">
 
-                <!-- 电影标题 -->
+                <!-- Film Title -->
                 <TextView
                     android:id="@+id/tvTitle"
                     android:layout_width="wrap_content"
@@ -50,7 +50,7 @@
                     android:textSize="24sp"
                     android:textStyle="bold" />
 
-                <!-- 导演 -->
+                <!-- Director -->
                 <TextView
                     android:id="@+id/tvDirector"
                     android:layout_width="wrap_content"
@@ -60,7 +60,7 @@
                     android:textColor="@color/textDark"
                     android:textSize="16sp" />
 
-                <!-- 类型 -->
+                <!-- Type -->
                 <TextView
                     android:id="@+id/tvGenre"
                     android:layout_width="wrap_content"
@@ -70,7 +70,7 @@
                     android:textColor="@color/textHint"
                     android:textSize="15sp" />
 
-                <!-- 年份 -->
+                <!-- Year -->
                 <TextView
                     android:id="@+id/tvYear"
                     android:layout_width="wrap_content"
@@ -81,14 +81,14 @@
                     android:textSize="15sp" />
 
 
-                <!-- 分隔线 -->
+                <!-- Separator -->
                 <View
                     android:layout_width="match_parent"
                     android:layout_height="1dp"
                     android:layout_marginBottom="12dp"
                     android:background="@color/colorSecondary" />
 
-                <!-- 电影描述 -->
+                <!-- Film description -->
                 <TextView
                     android:id="@+id/tvDescription"
                     android:layout_width="match_parent"
