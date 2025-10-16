@@ -7,6 +7,10 @@ import com.example.s8153946assignment2.util.Resource
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.launch
 import javax.inject.Inject
+// 🧠 DashboardViewModel
+// This ViewModel manages movie data loading for the dashboard screen.
+// It communicates with MovieRepository to fetch data from API,
+// and exposes LiveData<Resource<List<Movie>>> for UI observation.
 
 @HiltViewModel
 class DashboardViewModel @Inject constructor(
