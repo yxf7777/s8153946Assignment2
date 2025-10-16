@@ -22,6 +22,18 @@ This project demonstrates key Android development skills including:
 - MVVM architecture and LiveData
 - Clean UI design using XML
 
+
+---
+
+## 🛠️ Technologies Used
+- **Language:** Kotlin
+- **Architecture:** MVVM (Model–View–ViewModel)
+- **Dependency Injection:** Hilt
+- **Networking:** Retrofit + OkHttp
+- **UI Components:** RecyclerView, CardView, ConstraintLayout
+- **Testing:** JUnit (LoginValidatorTest)
+- **Version Control:** Git + GitHub
+
 ---
 
 ## 🔑 How to Log In
