@@ -1,0 +1,80 @@
+# 🎬 Movie App – Assignment 2
+**Unit:** NIT3213 Mobile Application Development
+**Student Name:** rocky Yu
+**Student ID:** s8153946
+
+---
+
+## 🧩 Project Overview
+This Android app is a **Movie Dashboard** that allows users to log in with their first name and student ID to view a list of movies.
+Each movie includes its **title, director, genre, release year, and description**.
+The user can click on any movie to view its details on a new page.
+
+This project demonstrates key Android development skills including:
+- Activity lifecycle management
+- RecyclerView with adapter
+- Intent and Parcelable data passing
+- Dependency Injection (Hilt)
+- MVVM architecture and LiveData
+- Clean UI design using XML
+
+---
+
+## 🔑 How to Log In
+- **First name:** your given name (e.g., `rocky`)
+- **Student ID:** your ID number without “s” (e.g., `8153946`)
+- Then tap **Login** to access the dashboard.
+
+---
+
+## ⚙️ How to Run the App
+1. Open the project in **Android Studio (version Arctic Fox or later)**.
+2. Let Gradle sync all dependencies automatically.
+3. Connect an emulator or Android device (Android 8.0+).
+4. Press **Run ▶️** to build and launch the app.
+
+---
+
+## 🧱 App Structure
+com.example.s8153946assignment2/
+│
+├── data/
+│ ├── model/ → Movie.kt
+│ ├── repository/ → Handles data fetching
+│
+├── ui/
+│ ├── login/ → LoginActivity + ViewModel
+│ ├── dashboard/ → DashboardActivity + MovieAdapter
+│ ├── detail/ → DetailActivity
+│
+├── di/ → Hilt dependency injection modules
+├── util/ → Resource.kt (sealed class for UI state)
+└── MyApp.kt → Application class with @HiltAndroidApp
+
+
+---
+
+## 🧠 Architecture
+The app follows the **MVVM (Model–View–ViewModel)** pattern.
+
+- **Model** – Data classes (`Movie.kt`)
+- **ViewModel** – Manages UI data and states (`LoginViewModel`, `DashboardViewModel`)
+- **View (Activity)** – Observes LiveData and updates the UI
+- **Repository** – Handles data logic and network access
+
+---
+
+## 🧩 Dependency Injection (Hilt)
+Hilt is used to manage dependencies automatically.
+All ViewModels and Activities are annotated with `@AndroidEntryPoint`,
+and `@HiltAndroidApp` is added in the main Application class.
+
+Key dependencies in `build.gradle`:
+```gradle
+implementation "com.google.dagger:hilt-android:2.48"
+kapt "com.google.dagger:hilt-compiler:2.48"
+
+## Version Control
+This project uses Git for version control.
+The GitHub repository includes detailed commit history that tracks the development process step-by-step.
+
