@@ -1,3 +1,6 @@
+// 🧠 MovieRepository
+// Handles API communication for login and movie data retrieval.
+// Acts as the single source of truth between ViewModels and ApiService.
 package com.example.s8153946assignment2.data.repository
 
 import com.example.s8153946assignment2.data.remote.DashboardResponse
