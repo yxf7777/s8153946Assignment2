@@ -9,6 +9,17 @@ This project is a simple movie dashboard app built using **MVVM architecture**, 
 
 ---
 
+
+## 🌐 Important Note Before Running
+Before running the app, please visit the following link in your browser:
+
+👉 [https://nit3213api.onrender.com/footscray/auth](https://nit3213api.onrender.com/footscray/auth)
+
+This will **wake up the server** to ensure that all movie data can load properly when the app starts.
+
+---
+
+
 ## 🧩 Project Overview
 This Android app is a **Movie Dashboard** that allows users to log in with their first name and student ID to view a list of movies.
 Each movie includes its **title, director, genre, release year, and description**.
@@ -42,6 +53,7 @@ This project demonstrates key Android development skills including:
 - Then tap **Login** to access the dashboard.
 
 ---
+
 
 ## ⚙️ How to Run the App
 1. Open the project in **Android Studio (version Arctic Fox or later)**.
